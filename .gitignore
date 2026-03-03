@@ -1,0 +1,28 @@
+# --- Python / Backend ---
+backend/venv/
+backend/.env
+backend/__pycache__/
+backend/*.pyc
+backend/.ipynb_checkpoints/
+
+# --- Données et IA (Très lourd / Confidentiel) ---
+# On ignore la base de données générée
+backend/chroma_db/
+# On ignore les PDF déposés par les utilisateurs
+backend/data/*
+# Mais on garde le dossier data lui-même
+!backend/data/.gitkeep
+
+# --- Node / Frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/*.log
+frontend/.DS_Store
+
+# --- OS / Systèmes ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

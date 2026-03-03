@@ -1,0 +1,28 @@
+# --- Note : Torch est géré par Conda, mais on peut le laisser ici ---
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+torchaudio
+
+# --- Serveur API ---
+fastapi
+uvicorn
+
+# --- LangChain (Architecture Modulaire) ---
+langchain
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-chroma
+
+# --- Intelligence Artificielle & NLP ---
+sentence-transformers
+transformers
+huggingface_hub
+
+# --- Documents & Utilitaires ---
+pypdf
+python-docx
+python-dotenv
+
+python-multipart
